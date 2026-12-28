@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Chi tiết dự án Website Portfolio Cá nhân (Responsive &amp; Interactive) xây dựng bằng HTML5, CSS3 và JavaScript thuần.">
+    <title>Website Portfolio Cá nhân (Responsive &amp; Interactive)</title>
+</head>
+<body>
+    <h1>Website Portfolio Cá nhân (Responsive &amp; Interactive)</h1>
+    <h2>
+        Bài toán cần giải quyết:
+    </h2>
+    <article>
+        Cần một trang web tập trung để trình bày hồ sơ cá nhân, năng lực chuyên môn và các bài tập học phần một cách trực quan hơn so với CV văn bản truyền thống, hỗ trợ người xem tìm hiểu thông tin, xem chi tiết sản phẩm, tải CV dạng PDF và liên hệ. Đồng thời, đề tài đặt ra ràng buộc kỹ thuật nghiêm ngặt: xây dựng hoàn toàn bằng HTML5, CSS3 và JavaScript thuần (không dùng Bootstrap, Tailwind, React, Vue, jQuery hay mẫu giao diện có sẵn) và không triển khai backend, nên biểu mẫu liên hệ phải mô phỏng rõ ràng ở phía trình duyệt.
+    </article>
+    <h2>
+        Các chức năng chính:
+    </h2>
+    <article>
+        <ul>
+            <li>
+                <b>Bố cục một trang cuộn dọc gồm 8 khu vực chuẩn hóa:</b> Đầu trang và thanh điều hướng bám trên đầu trang, Giới thiệu đầu trang (họ tên, vai trò định hướng, đoạn mô tả 30–60 từ, ảnh đại diện và hai nút hành động), Giới thiệu bản thân (100–200 từ, thông tin học vấn, điểm mạnh, mục tiêu ngắn hạn và liên kết tải CV PDF), Kỹ năng (ít nhất 6 kỹ năng chia thành nhóm chuyên môn và bổ trợ), Dự án cá nhân, Dòng thời gian học vấn – hoạt động (ít nhất 3 mốc theo trình tự thời gian nhất quán), Liên hệ và Chân trang kèm ghi nguồn tài nguyên bên ngoài.
+            </li>
+            <li>
+                <b>Trang con riêng cho chi tiết dự án:</b> Tổ chức 3 dự án thuộc 3 nhóm (Hạ tầng mạng, Cơ sở dữ liệu, Website); mỗi thẻ dự án liên kết tới một trang HTML con riêng (như csdl.html, portfolio.html) để trình bày trọn vẹn bài toán, chức năng, đóng góp, khó khăn và bài học rút ra mà không làm trang chính quá dài.
+            </li>
+            <li>
+                <b>Giao diện thích ứng đa thiết bị (Responsive) &amp; khả năng truy cập:</b> Tối ưu bố cục tại 3 mốc chiều rộng 390px (điện thoại), 768px (máy tính bảng) và 1280px (máy tính để bàn) để hạn chế tràn ngang hay che khuất nội dung; phân tách rõ button cho thao tác và a cho liên kết, đồng thời thiết lập trạng thái :hover và :focus-visible hỗ trợ điều hướng bằng bàn phím.
+            </li>
+            <li>
+                <b>Nhóm tính năng tương tác JavaScript thuần (giai đoạn tích hợp tiếp theo):</b> Thu gọn/mở rộng menu trên điện thoại, lọc dự án theo nhóm (có lựa chọn “Tất cả”), kiểm tra hợp lệ biểu mẫu liên hệ (không chấp nhận trường chỉ chứa khoảng trắng, kiểm tra định dạng email, chủ đề từ 5 ký tự, nội dung từ 20 ký tự, báo lỗi tại đúng ô nhập và hiển thị thông báo “Dữ liệu đã nhập hợp lệ. Đây là biểu mẫu mô phỏng, thông tin chưa được gửi.” khi hợp lệ), chuyển đổi giao diện Sáng/Tối lưu bằng localStorage và nút cuộn về đầu trang.
+            </li>
+        </ul>
+    </article>
+    <h2>
+        Đóng góp cá nhân:
+    </h2>
+    <article>
+        <ul>
+            <li>
+                Tự biên soạn nội dung thật từ hồ sơ học tập (định hướng Frontend Developer, thông tin trường/ngành, các mốc thành tích và chuỗi bài tập Mạng máy tính, Cơ sở dữ liệu 2) thay vì dùng dữ liệu giả hay sao chép mẫu có sẵn.
+            </li>
+            <li>
+                Tổ chức mã nguồn main.html, các trang con dự án và style.css bằng hệ thống thẻ HTML5 ngữ nghĩa (header, nav, main, section, article, footer), khai báo đầy đủ &lt;!DOCTYPE html&gt;, lang="vi", UTF-8, viewport, tiêu đề, mô tả và rà soát để tránh trùng lặp ID hay liên kết neo lỗi.
+            </li>
+            <li>
+                Phối hợp linh hoạt Flexbox (cho thanh điều hướng, cụm biểu tượng hồ sơ và căn chỉnh hàng ngang) với CSS Grid (cho lưới thẻ kỹ năng .GridKyNang, khu vực giới thiệu #gt-ban-than và danh sách dự án), đồng thời tự xây dựng dòng thời gian dọc trong #kinh-nghiem bằng CSS thuần.
+            </li>
+            <li>
+                Chủ động tách rõ nguồn gốc và mức độ hoàn thiện của từng dự án học phần để đảm bảo thông tin trung thực trên trang Portfolio.
+            </li>
+        </ul>
+    </article>
+    <h2>
+        Khó khăn và cách xử lý:
+    </h2>
+    <article>
+        <ul>
+            <li>
+                <b>Đường kẻ dọc của dòng thời gian không hiển thị:</b> Trong khu vực #kinh-nghiem, pseudo-element .timeline::after ban đầu không xuất hiện do thiếu thuộc tính bắt buộc content: "" và chưa tách rõ vai trò position: relative ở khung cha với position: absolute ở phần tử giả. Cách xử lý: Bổ sung content: "" cùng tọa độ định vị để đường trục dọc hiển thị khớp với các thẻ .card.
+            </li>
+            <li>
+                <b>Căn chỉnh cột lưới, hình ảnh và liên kết có biểu tượng:</b> Chia cột bằng phần trăm dễ lệch khi đi kèm gap, ảnh trong .GridKyNang khó canh trái và dễ méo, còn thẻ &lt;a&gt;/&lt;img&gt; trong mục .ho-so ở #lien-he dễ xuống dòng khi đặt cạnh thẻ &lt;p&gt;. Cách xử lý: Chuyển sang đơn vị fr (như 7fr 3fr) để trình duyệt tự tính khoảng gap, dùng object-fit: contain kết hợp kích thước phù hợp để giữ đúng tỷ lệ ảnh và dùng Flexbox để xếp biểu tượng (GitHub, LinkedIn, HackerRank) thẳng hàng với nhãn chữ.
+            </li>
+            <li>
+                <b>Thanh điều hướng che tiêu đề và lỗi nhỏ khi reset CSS:</b> Menu bám đầu trang dễ che mất tiêu đề mục khi nhấn liên kết neo; việc reset margin/padding toàn cục làm mất dấu đầu dòng ở danh sách .DiemManh, còn list-style-position: inside gây xuống dòng lệch đoạn văn. Cách xử lý: Thêm scroll-margin-top (hoặc scroll-padding-top) tương ứng chiều cao header, khôi phục lề danh sách riêng cho .DiemManh, kiểm tra lại độ tương phản ở khu vực cuối trang (như liên kết GitHub) và theo dõi thứ tự focus bằng :focus-visible.
+            </li>
+            <li>
+                <b>Chưa có nền tảng JavaScript khi bắt đầu đề tài:</b> Nhiều yêu cầu tương tác cần viết hàm rõ nhiệm vụ, gắn sự kiện qua addEventListener và hạn chế lỗi làm gián đoạn chức năng. Cách xử lý: Dựng vững phần khung HTML5 ngữ nghĩa và giao diện đáp ứng CSS3 trước, rồi tách phần JavaScript thành từng hạng mục nhỏ độc lập (menu mobile, bộ lọc, kiểm tra biểu mẫu, sáng/tối với localStorage) để lần lượt học và hoàn thiện dần.
+            </li>
+        </ul>
+    </article>
+    <h2>
+        Kết quả và bài học rút ra:
+    </h2>
+    <article>
+        <ul>
+            <li>
+                <b>Kết quả:</b> Hoàn thành khung trang chính và giao diện đáp ứng bằng HTML5/CSS3 thuần không phụ thuộc thư viện ngoài, đáp ứng đầy đủ bố cục 8 khu vực bắt buộc cùng cấu trúc trang con chi tiết dự án rõ ràng trên các mốc 390px, 768px và 1280px; danh mục các hàm JavaScript cần tích hợp cũng đã được phân chia cụ thể để hoàn thiện ở bước tiếp theo.
+            </li>
+            <li>
+                <b>Bài học:</b> Hiểu sâu hơn cách tổ chức HTML ngữ nghĩa, phối hợp CSS Grid với Flexbox, cơ chế của position, pseudo-element (::before/::after) và vai trò của trạng thái focus đối với người dùng. Đồng thời rèn luyện tư duy làm việc thực tế: ưu tiên dựng chắc bộ khung cốt lõi trước khi chăm chút hiệu ứng và nắm rõ từng dòng mã nguồn để tự tin giải thích khi phản biện.
+            </li>
+        </ul>
+    </article>
+</body>
+</html>

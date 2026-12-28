@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thiết kế hệ thống mạng gia đình</title>
+    <link rel="stylesheet" href="chi-tiet-du-an.css">
+</head>
+<body>
+    <h1>Thiết kế hệ thống mạng LAN & WLAN cho nhà ở gia đình 2 tầng</h1>
+    <h2>
+        Bài toán cần giải quyết:
+    </h2>
+    <article>
+        Ngôi nhà 2 tầng (mặt sàn 5m x 15m, gồm 10 khu vực chức năng) có kết cấu sàn bê tông cốt thép và nhiều tường ngăn gây suy hao mạnh tín hiệu Wi-Fi. Hệ thống cần đáp ứng đồng thời nhiều nhu cầu khác nhau: kết nối độ trễ thấp cho máy tính học tập chuyên ngành IT, băng thông cao cho Smart TV phát nội dung 4K ở phòng khách, kết nối ổn định cho thiết bị di động làm việc và vùng phủ sóng dễ sử dụng cho phòng ngủ người lớn tuổi ở tầng trệt.
+    </article>
+    <h2>
+        Các chức năng chính:
+    </h2>
+    <article>
+        <ul>
+            <li>
+                <b>Hạ tầng kết nối lai (Hybrid LAN/WLAN):</b> Sử dụng đường cáp trục chính Cat6 đạt chuẩn Gigabit (1 Gbps nối thông tầng từ Router chính (Tầng 1) lên Access Point (Tầng 2), kết hợp phát Wi-Fi song băng tần (2.4 GHz xuyên tường xa và 5 GHz tốc độ cao).Quản lý và cấp phát địa chỉ IP: Cấu hình DHCP cấp phát tự động cho các thiết bị di động trong dải mạng 192.168.1.0/24, đồng thời gán IP tĩnh cho các thiết bị cố định như Smart TV (192.168.1.5) và Access Point (192.168.1.2) để dễ quản trị.Chia sẻ kết nối Internet (NAT): Cho phép toàn bộ thiết bị trong mạng nội bộ dùng chung một đường truyền cáp quang từ nhà mạng (ISP) an toàn và ổn định.
+            </li>
+            <li>
+                <b>Quản lý và cấp phát địa chỉ IP:</b> Cấu hình DHCP cấp phát tự động cho các thiết bị di động trong dải mạng 192.168.1.0/24, đồng thời gán IP tĩnh cho các thiết bị cố định như Smart TV (192.168.1.5) và Access Point (192.168.1.2) để dễ quản trị.
+            </li>
+            <li>
+                <b>Chia sẻ kết nối Internet (NAT):</b> Cho phép toàn bộ thiết bị trong mạng nội bộ dùng chung một đường truyền cáp quang từ nhà mạng (ISP) an toàn và ổn định.
+            </li>
+        </ul>
+    </article>
+    <h2>
+        Đóng góp cá nhân:
+    </h2>
+    <article>
+        <ul>
+            <li>
+                Phân tích hiện trạng mặt bằng và lập bảng dự toán tối ưu chi phí triển khai (tổng ngân sách vật tư khoảng 3.140.000 VNĐ cùng lộ trình thi công 3 ngày).
+            </li>
+            <li>
+                Thiết kế bản vẽ bố trí vị trí thiết bị và tuyến cáp đi âm trong hộp kỹ thuật dọc cầu thang để giữ thẩm mỹ cho ngôi nhà.
+            </li>
+            <li>
+                Xây dựng hoàn chỉnh sơ đồ mạng logic trên Cisco Packet Tracer và kiểm thử khả năng thông mạng giữa các tầng.
+            </li>
+        </ul>
+    </article>
+    <h2>
+        Khó khăn và cách xử lý:
+    </h2>
+    <article>
+        <ul>
+            <li>
+                <b>Khó khăn 1 (Suy hao sóng liên tầng):</b> Sàn bê tông ngăn cách khiến sóng Wi-Fi từ tầng 1 lên tầng 2 bị yếu và chập chờn. Cách xử lý: Triển khai tuyến cáp mạng Cat6 đi xuyên sàn dọc cầu thang lên thẳng Access Point đặt ở độ cao 2m tại khu sinh hoạt chung tầng 2, từ đó chia nhánh dây trực tiếp vào máy tính bàn học tập.
+            </li>
+            <li>
+                <b>Khó khăn 2 (Góc khuất cuối tầng 1):</b> Khu vực phòng ngủ ông bà và nhà bếp nằm cách Router 8–10m, bị chắn bởi cầu thang bê tông. Cách xử lý: Tận dụng băng tần 2.4GHz để tăng độ xuyên tường và đề xuất hướng nâng cấp lên hệ thống Wi-Fi Mesh (bổ sung Node phụ tại bàn ăn) hỗ trợ chuyển vùng mượt mà (IEEE 802.11r/k/v).
+            </li>
+        </ul>
+    </article>
+    <h2>
+        Kết quả và bài học rút ra:
+    </h2>
+    <article>
+        <li>
+            <b>Kết quả:</b> Hoàn thành trọn vẹn bộ hồ sơ thiết kế kỹ thuật kèm sơ đồ mặt bằng 2D và mô hình mô phỏng hoạt động thông suốt, đảm bảo kết nối ổn định cho toàn bộ thiết bị trong gia đình.
+        </li>
+        <li>
+            <b>Bài học:</b> Nắm vững cách kết hợp ưu nhược điểm giữa mạng có dây và không dây, rèn luyện tư duy quy hoạch dải IP khoa học cũng như cân bằng giữa hiệu năng kỹ thuật, tính thẩm mỹ và chi phí thực tế.
+        </li>
+    </article>
+</body>
+</html>

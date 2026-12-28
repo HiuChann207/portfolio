@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thiết kế hệ thống mạng gia đình</title>
+    <link rel="stylesheet" href="chi-tiet-du-an.css">
+</head>
+<body>
+    <h1>Thiết kế và Lập trình Cơ sở dữ liệu Quản lý Bán hàng</h1>
+    <h2>
+        Bài toán cần giải quyết:
+    </h2>
+    <article>
+        Hoạt động quản lý bán hàng và kho hàng liên quan đến nhiều luồng dữ liệu đan xen: thông tin khách hàng, nhà cung cấp, phiếu nhập, sản phẩm, đơn đặt hàng kèm hóa đơn điện tử, nhân viên đảm nhiệm nhiều chức vụ và các chương trình khuyến mãi áp dụng linh hoạt. Nếu thiết kế thiếu chặt chẽ, hệ thống dễ gặp sai lệch dữ liệu như nhập sai định dạng email/số điện thoại, nhân viên chưa đủ tuổi lao động, thứ tự ngày tạo – thanh toán – giao hàng bất hợp lý, giá trị tiền/số lượng âm, cũng như mất đồng bộ số lượng tồn kho và giá bán mỗi khi phát sinh hoặc chỉnh sửa đơn hàng, phiếu nhập.
+    </article>
+    <h2>
+        Các chức năng chính:
+    </h2>
+    <article>
+        <ul>
+            <li>
+                <b>Lược đồ quan hệ 13 bảng chuẩn hóa:</b> Bao gồm 8 bảng cốt lõi (KhachHang, NhanVien, NhaCungCap, SanPham, DonDatHang_HoaDon, PhieuNhap, ChiTietPhieuNhap, ChiTietDonHang) và 5 bảng mở rộng xử lý quan hệ nhiều–nhiều cho nghiệp vụ phân công đa chức vụ (ChucVu, PhanCong) cùng quản lý khuyến mãi (KhuyenMai, ChiTietKhuyenMai, ApDungKhuyenMai).
+            </li>
+            <li>
+                <b>Kiểm soát toàn vẹn dữ liệu đa tầng:</b> Áp dụng UNIQUE và CHECK cho email (chỉ nhận tên miền @gmail.com, @yahoo.com, @ute.udn.vn và bắt đầu bằng chữ cái), số điện thoại (10–11 chữ số bắt đầu bằng 0), độ tuổi nhân viên từ đủ 18 tuổi, trình tự thời gian hợp lệ (ngayTaoDH <= ngayThanhToan <= ngayGiaoHang), giới hạn tập giá trị/mặc định cho trạng thái đơn (OrdInvStatus, trangThaiDonHang), chức vụ (tenCV), khu vực (Đà Nẵng, TP Hồ Chí Minh, Quảng Nam), chặn số âm ở các cột tiền và số lượng, đồng thời gắn ON DELETE CASCADE và ON UPDATE CASCADE trên các khóa ngoại.
+            </li>
+            <li>
+                <b>15 truy vấn thống kê và khai thác dữ liệu:</b> Giải quyết các bài toán truy xuất thực tế bằng Subquery, TOP ... WITH TIES, NOT IN, GROUP BY / HAVING và AVG(DISTINCT ...) như tìm sản phẩm nằm trong top 3 giá bán cao nhất hoặc bán chạy nhất, thống kê sản phẩm chưa từng bán, lọc đơn hàng không cần xuất hóa đơn điện tử (maHoaDonDienTu IS NULL), tính doanh thu theo tháng vượt ngưỡng và tổng hợp giá nhập/bán trung bình – cao nhất – thấp nhất của từng mặt hàng.
+            </li>
+            <li>
+                <b>Lập trình hàm và thủ tục T-SQL:</b> Tự động sinh mã định danh 7 ký tự theo tiền tố (fnTangID, fnTangID_KhachHang, fnTangID_SanPham, fnTangID_NhaCungCap kèm các thủ tục có tham số OUTPUT như pridNext_KhachHang), tính chiết khấu theo bậc giá trị đơn hàng (CASE WHEN, IF/FLOOR), phân hạng khách hàng (Khách Vip, Khách hàng tiềm năng) và đóng gói các báo cáo có tham số đầu vào (prTopSanPhamBanChay, prThangDoanhThuTrenX, prThongKeGiaNhap, prThongKeSoLanMua).
+            </li>
+            <li>
+                <b>Tự động hóa kho và giá bán bằng 6 Trigger:</b> Triển khai bộ 3 Trigger (AFTER INSERT, DELETE, UPDATE) trên ChiTietDonHang để tự động trừ, hoàn lại hoặc điều chỉnh soLuongHienCon và đồng bộ donGia theo giá bán hiện hành ở bảng SanPham; kết hợp bộ 3 Trigger tương ứng trên ChiTietPhieuNhap để cập nhật tồn kho và tự động định giá bán mới đảm bảo biên lợi nhuận 30% (donGiaBan = 1.30 * giaNhap) mỗi khi nhập hàng.
+            </li>
+        </ul>
+    </article>
+    <h2>
+        Đóng góp cá nhân:
+    </h2>
+    <article>
+        <ul>
+            <li>
+                Thiết kế và tái cấu trúc toàn bộ cơ sở dữ liệu TNH_5135 trên SQL Server từ bước khởi tạo bảng đến bổ sung cột/bảng bằng ALTER TABLE (nổi bật là tách thuộc tính phức hợp diaChiKH thành 5 cột soNha, Duong, PhuongXa, QuanHuyen, TinhThanh và thêm cột theo dõi OrdInvStatus).
+            </li>
+            <li>
+                Thiết lập SET DATEFORMAT dmy để đồng bộ định dạng ngày tháng và tự xây dựng bộ dữ liệu kiểm thử gồm 10 khách hàng, 10 nhà cung cấp, 10 nhân viên, 4 chức vụ, 11 sản phẩm, 20 phiếu nhập (22 dòng chi tiết), 16 bản ghi phân công, 10 khuyến mãi cùng 48 đơn hàng giai đoạn 2024–2026 (62 dòng chi tiết đơn hàng) nhằm bao phủ các tình huống như sản phẩm chưa bán, đơn có nhiều mặt hàng, khách mua lặp lại và đơn không xuất hóa đơn.
+            </li>
+            <li>
+                Trực tiếp viết và chạy thử từng câu truy vấn, hàm, thủ tục cùng các kịch bản INSERT/UPDATE/DELETE kiểm chứng hoạt động của Trigger.
+            </li>
+        </ul>
+    </article>
+    <h2>
+        Khó khăn và cách xử lý:
+    </h2>
+    <article>
+        <ul>
+            <li>
+                <b>Giữ khớp tồn kho khi chỉnh sửa hoặc hủy chi tiết đơn/phiếu nhập:</b> Nếu chỉ trừ hoặc cộng tồn kho lúc INSERT, số liệu trong bảng SanPham sẽ lệch khi có thao tác đổi số lượng hoặc xóa dòng hàng. Cách xử lý: Viết đầy đủ cả Trigger AFTER UPDATE và AFTER DELETE, lấy chênh lệch giữa hai bảng ảo deleted và inserted (d.soLuongDat - i.soLuongDat cho chi tiết đơn hàng và i.soLuongNhap - d.soLuongNhap cho chi tiết phiếu nhập) để điều chỉnh chính xác soLuongHienCon.
+            </li>
+            <li>
+                <b>Tự động tăng mã khóa chính dạng chuỗi có tiền tố:</b> Các mã định danh cố định 7 ký tự (KH00001, NCC0001, 1350001) không dùng được thuộc tính IDENTITY kiểu số nguyên. Cách xử lý: Tách phần tiền tố và phần số bằng LEFT/RIGHT, ép kiểu sang INT để cộng thêm 1, sau đó ghép lại bằng CONCAT kết hợp FORMAT(..., 'D4'/'D5') (hoặc đệm chuỗi '000000' trong hàm dùng chung fnTangID) để giữ đúng độ dài 7 ký tự.
+            </li>
+            <li>
+                <b>Lệch định dạng ngày và sót dữ liệu đồng hạng:</b> Nhập ngày theo thói quen Việt Nam (dd/mm/yyyy) dễ bị lỗi hoặc đảo ngày/tháng tùy cấu hình máy, còn câu lệnh TOP 1 thông thường dễ bỏ sót các sản phẩm có cùng số lần nhập. Cách xử lý: Khai báo SET DATEFORMAT dmy trước phần INSERT và áp dụng TOP 1 WITH TIES kết hợp truy vấn con để trả về đầy đủ các bản ghi đồng hạng.
+            </li>
+        </ul>
+    </article>
+    <h2>
+        Kết quả và bài học rút ra:
+    </h2>
+    <article>
+        <li>
+            <b>Kết quả:</b> Hoàn thiện bộ mã nguồn TNH_135.sql bao quát từ khâu thiết kế lược đồ 13 bảng, ràng buộc toàn vẹn, bộ dữ liệu mẫu nhiều năm (2024–2026) đến 15 truy vấn thống kê, nhóm hàm/thủ tục T-SQL và 6 Trigger đồng bộ tồn kho – giá bán, đáp ứng đầy đủ nội dung chuỗi bài tập thực hành môn Cơ sở dữ liệu 2.
+        </li>
+        <li>
+            <b>Bài học:</b> Nắm vững cách kết hợp ưu nhược điểm giữa mạng có dây và không dây, rèn luyện tư duy quy hoạch dải IP khoa học cũng như cân bằng giữa hiệu năng kỹ thuật, tính thẩm mỹ và chi phí thực tế.
+        </li>
+    </article>
+</body>
+</html>

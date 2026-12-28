@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio sinh viên ngành CNTT năm 2">
+    <title>Tran Nhu Hieu</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body id="body">
+    <!-- 1. Đầu trang và thanh điều hướng -->
+    <header id="header">
+        <img class="logo" src="icons/logo.jpg">
+        <nav id="thanh-dieu-huong">
+            <a class="zoom in-dam" href="#gt-dau-trang">Trang chủ</a>
+            <a class="zoom in-dam" href="#gt-ban-than">Giới thiệu</a>
+            <a class="zoom in-dam" href="#ky-nang">Kỹ năng</a>
+            <a class="zoom in-dam" href="#du-an-ca-nhan">Dự án</a>
+            <a class="zoom in-dam" href="#lien-he">Liên hệ</a>
+        </nav>
+        <div class="icons">
+            <button id="nut-sang-toi" type="button" title="Chế độ sáng-tối">
+                <img class="sang-toi zoom" src="icons/dark_mode.svg">
+            </button>
+
+            <button id="nut-tai-cv" type="button" title="Tải CV">
+                <a href="CV.pdf" download="">
+                    <img class="tai-cv zoom" src="icons/download.svg">
+                </a>
+            </button>
+
+            <button id="menu-dong-mo" type="button">
+                <img class="zoom" src="icons/menu.svg">
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- 2. Giới thiệu đầu trang -->
+        <section id="gt-dau-trang">
+            <!-- 2.1. Thông tin chính-->
+            <div class="thong-tin-chinh">
+                <h1>Trần Như Hiếu</h1>
+                <h2>Sinh viên Công nghệ thông tin — Định hướng Frontend Developer</h2>
+                <article>
+                    Chào mừng bạn đến với portfolio cá nhân của mình — nơi lưu giữ hành trình học tập, các dự án thực hành từ thiết kế giao diện web, cơ sở dữ liệu đến mạng máy tính, cùng những kỹ năng mình đang tích lũy trên con đường trở thành một Frontend Developer. Mời bạn dạo một vòng để hiểu thêm về cách mình xây dựng sản phẩm nhé!
+                </article>
+            </div>
+        
+            <!-- 2.2. Thông tin phụ-->
+            <div class="thong-tin-phu">
+                <img class="anh" src="images/anh-the.jpg">
+                <div class="nut">
+                    <button class="zoom">
+                        <a href="#du-an-ca-nhan">Xem dự án</a>
+                    </button>
+                    <button class="zoom">
+                        <a class="zoom" href="#lien-he">Liên hệ</a>
+                    </button>
+                </div>
+            </div>
+        </section>
+        
+        <!-- 3. Giới thiệu bản thân -->
+        <section id="gt-ban-than">
+            <!-- Giới thiệu -->
+            <div class="gioi-thieu">
+                <h2>Giới thiệu bản thân</h2>
+                <!-- 3.1. Thông tin bản thân-->
+                <div class="thong-tin-ban-than">
+                    <!--<h3>Thông tin về tôi:</h3>-->
+                    <article>
+                        <p>
+                            Xin chào, mình là Trần Như Hiếu, hiện là sinh viên năm hai ngành Công nghệ thông tin tại Trường Đại học Sư phạm Kỹ thuật – Đại học Đà Nẵng.
+                        </p>
+                        <p>
+                            Mình có niềm yêu thích đặc biệt với mảng phát triển web, nhất là việc biến những bản thiết kế thành giao diện chuẩn ngữ nghĩa, gọn gàng và hiển thị mượt mà trên mọi thiết bị. Bên cạnh kiến thức nền tảng trên giảng đường về lập trình hướng đối tượng (Java), thuật toán (C) và cơ sở dữ liệu (SQL Server, T-SQL), mình thường xuyên tự thực hành qua các dự án cá nhân bằng HTML5, CSS3, JavaScript và quản lý mã nguồn với Git/GitHub. Với mình, mỗi dự án đều là một cơ hội để rèn luyện tư duy logic, tính cẩn thận và khả năng giải quyết vấn đề thực tế. 
+                        </p>
+                    </article>
+                </div>
+            </div>
+            <!-- Nội dung -->
+            <div class="noi-dung">
+                <!-- 3.2. Thông tin học vấn-->
+                <div class="thong-tin-hoc-van">
+                    <h3>Thông tin học vấn</h3>
+                    <article>
+                        <p>Trường Đại học Sư phạm Kỹ thuật - Đại học Đà Nẵng</p>
+                        <p>Ngành Công nghệ thông tin</p>
+                        <p>2025-2030</p>
+                    </article>
+                </div>
+                
+                <!-- 3.3. Điểm mạnh-->
+                <div class="diem-manh">
+                    <h3>Điểm mạnh</h3>
+                    <article>
+                        <ul>
+                            <li>
+                                <p class="tieu-de">Khả năng đọc hiểu tiếng Anh tốt:</p>
+                                <p>Dễ dàng tiếp cận tài liệu kỹ thuật, tra cứu lỗi và tự tìm hiểu các công cụ mới mà không gặp rào cản ngôn ngữ.</p>
+                            </li>
+                            <li>
+                                <p class="tieu-de">
+                                    Tò mò và thích tự mày mò:
+                                </p>
+                                <p>
+                                    Thường vibecoding các ứng dụng nhỏ cho bản thân và mọi người sử dụng, mày mò cách cài win và linux,...
+                                </p>
+                            </li>
+                            <li>
+                                <p class="tieu-de">
+                                    Nhiệt tình và thân thiện:
+                                </p>
+                                <p>
+                                    Hay giúp đỡ bạn bè trong học tập, chuẩn bị công tác hậu cần cho các sự kiện của đoàn trường.
+                                </p>
+                            </li>
+                        </ul>
+                    </article>
+                </div>
+                
+                <!-- 3.4. Mục tiêu ngắn hạn-->
+                <div class="muc-tieu-ngan-han">
+                    <h3>Mục tiêu ngắn hạn</h3>
+                    <article>
+                        <p>Hoàn thiện vững chắc nền tảng Frontend/Backend trong năm học này và tìm kiếm cơ hội thực tập sinh Lập trình Web để cọ xát với quy trình phát triển phần mềm chuyên nghiệp.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+        
+        <!-- 4. Kỹ năng -->
+        <section id="ky-nang">
+            <h2 class="tieu-de">Kỹ năng</h2>
+            <div class="Gridky-nang">
+                <h3 class="tieu-de td1">Kỹ năng chuyên môn</h3>
+                <div class="card c1">
+                    <img class="anh" src="images/KyNang_web.png">
+                    <div class="danh-gia">
+                        <img src="icons/star_rate.svg"><img src="icons/star_rate.svg"><img src="icons/star_rate.svg">
+                    </div>
+                    <p>Biết tạo một trang web cơ bản</p>
+                </div>
+                <div class="card c2">
+                    <img class="anh" src="images/KyNang_C.png">
+                    <div class="danh-gia">
+                        <img src="icons/star_rate.svg"><img src="icons/star_rate.svg"><img src="icons/star_rate.svg">
+                    </div>
+                    <p>Biết sử dụng ngôn ngữ C để giải thuật toán</p>
+                </div>
+                <div class="card c3">
+                    <img class="anh" src="images/KyNang_csdl.jpg">
+                    <div class="danh-gia">
+                        <img src="icons/star_rate.svg"><img src="icons/star_rate.svg"><img src="icons/star_rate.svg"><img src="icons/star_rate.svg">
+                    </div>
+                    <p>Biết tạo ERD và sử dụng ngôn ngữ SQL</p>
+                </div>
+        
+                <h3 class="tieu-de td2">Kỹ năng bổ trợ</h3>
+                <div class="card c4">
+                    <img class="anh" src="images/KyNang_tiengAnh.png">
+                    <div class="danh-gia">
+                        <img src="icons/star_rate.svg"><img src="icons/star_rate.svg"><img src="icons/star_rate.svg">
+                    </div>
+                    <p>Tiếng Anh trình độ A2.3</p>
+                </div>
+                <div class="card c5">
+                    <img class="anh" src="images/KyNang_thoigian.jpg">
+                    <div class="danh-gia">
+                        <img src="icons/star_rate.svg"><img src="icons/star_rate.svg"><img src="icons/star_rate.svg">
+                    </div>
+                    <p>Có kĩ năng quản lí thời gian</p>
+                </div>
+                <div class="card c6">
+                    <img class="anh" src="images/KyNang_teamwork.jpg">
+                    <div class="danh-gia">
+                        <img src="icons/star_rate.svg"><img src="icons/star_rate.svg"><img src="icons/star_rate.svg">
+                    </div>
+                    <p>Kỹ năng làm việc nhóm</p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- 5. Dự án cá nhân -->
+        <section id="du-an-ca-nhan">
+            <h2 class="tieu-de">Dự án cá nhân</h2>
+            <div class="loc-du-an">
+                <button class="tat-ca zoom dang-chon" data-nhom="tat-ca">
+                    Tất cả
+                </button>
+                <button class="mmt zoom" data-nhom="mmt">
+                    Mạng máy tính
+                </button>
+                <button class="csdl zoom" data-nhom="csdl">
+                    CSDL
+                </button>
+                <button class="web zoom" data-nhom="web">
+                    Web
+                </button>
+            </div>
+            <!-- Dự án 1 -->
+            <div class="card" data-nhom="mmt">
+                <img class="anh" src="images/DuAn/mang_may_tinh.png" alt="du-an-thiet-ke-mang-gia-dinh">
+        
+                <div class="Group_noi_dung">
+                    <h3 class="tieu-de">Thiết kế hệ thống mạng LAN & WLAN cho nhà ở gia đình 2 tầng</h3>
+
+                    <p class="tieu-de">Mô tả ngắn về mục tiêu: </p>
+                    <article>
+                        Khảo sát và thiết kế hạ tầng mạng có dây (LAN) kết hợp không dây (WLAN) cho nhà ở 2 tầng (tổng diện tích 150 mét vuông), nhằm xóa bỏ điểm chết Wi-Fi do tường bê tông, tối ưu băng thông cho nhu cầu học tập, giải trí và đảm bảo tính thẩm mỹ, tiết kiệm chi phí.
+                    </article>
+                    <p class="tieu-de">Công nghệ sử dụng: </p>
+                    <article>
+                        Ethernet IEEE 802.3ab (1000BASE-T), Wi-Fi Dual-Band (802.11ac/ax), Cáp Cat6 UTP, DHCP / NAT, Cisco Packet Tracer.
+                    </article>
+                    <p class="tieu-de">Vai trò & Công việc thực hiện: </p>
+                    <article>
+                        Thực hiện độc lập — Khảo sát mặt bằng kiến trúc, lên phương án đi dây trục chính (Backbone), quy hoạch dải địa chỉ IP nội bộ, lập dự toán thiết bị và dựng mô hình mô phỏng kiểm thử.
+                    </article>
+                    
+                    <button class="zoom"><a href="web-con/mang-may-tinh.html" target="_blank">Xem chi tiết</a></button>
+                </div>
+            </div>
+        
+            <!-- Dự án 2 -->
+            <div class="card" data-nhom="csdl">
+                <img class="anh" src="images/DuAn/ERD.jpg" alt="ERD-quan-ly-ban-hang">
+        
+                <div class="Group_noi_dung">
+                    <h3 class="tieu-de">Thiết kế và Lập trình Cơ sở dữ liệu Quản lý Bán hàng</h3>
+                    <p class="tieu-de">Mô tả ngắn về mục tiêu: </p>
+                    <article>
+                        Xây dựng cơ sở dữ liệu quan hệ chuẩn hóa trên SQL Server để quản lý toàn diện quy trình kinh doanh bán lẻ từ nhập kho, quản lý sản phẩm, phân công nhân sự, áp dụng khuyến mãi đến xử lý đơn đặt hàng và xuất hóa đơn điện tử.
+                    </article>
+                    
+                    <p class="tieu-de">Công nghệ sử dụng: </p>
+                    <article>
+                        SQL Server, T-SQL, Database Diagram (ERD), Stored Procedures, User-Defined Functions, Triggers.
+                    </article>
+                    
+                    <p class="tieu-de">Vai trò & Công việc thực hiện: </p>
+                    <article>
+                        Thực hiện độc lập — Thiết kế cấu trúc 13 bảng, thiết lập khóa chính/khóa ngoại và ràng buộc kiểm tra (CHECK, UNIQUE, DEFAULT), khởi tạo bộ dữ liệu mẫu giai đoạn 2024–2026 và lập trình các khối xử lý tự động bằng T-SQL.
+                    </article>
+                    
+                    <button class="zoom"><a href="web-con/csdl.html" target="_blank">Xem chi tiết</a></button>
+                </div>
+            </div>
+        
+            <!-- Dự án 3 -->
+            <div class="card" data-nhom="web">
+                <img class="anh" src="images/DuAn/KyNang_web.png" alt="web-ePortfolio">
+        
+                <div class="Group_noi_dung">
+                    <h3 class="tieu-de">Website Portfolio Cá nhân (Responsive & Interactive)</h3>
+                    <p class="tieu-de">Mô tả ngắn về mục tiêu: </p>
+                    <article>
+                        Thiết kế và lập trình website một trang (Single-page scrolling) giới thiệu thông tin cá nhân, kỹ năng chuyên môn, các dự án học thuật và biểu mẫu liên hệ trực tuyến, đảm bảo hiển thị chuẩn trên cả điện thoại, máy tính bảng và máy tính để bàn.
+                    </article>
+                    
+                    <p class="tieu-de">Công nghệ sử dụng: </p>
+                    <article>
+                        HTML5 Semantic, CSS3 (Flexbox, Grid, Variables), Responsive Web Design, Vanilla JavaScript
+                    </article>
+                    
+                    <p class="tieu-de">Vai trò & Công việc thực hiện: </p>
+                    <article>
+                        Thiết kế giao diện (UI), xây dựng cấu trúc HTML chuẩn ngữ nghĩa, viết toàn bộ mã định kiểu CSS thuần không dùng framework và tích hợp các chức năng tương tác phía trình duyệt.
+                    </article>
+                    
+                    <button class="zoom"><a href="web-con/web-portfolio-ca-nhan.html" target="_blank">Xem chi tiết</a></button>
+                </div>
+            </div>
+        </section>
+        
+        <!-- 6. Học vấn, kinh nghiệm và hoạt động -->
+        <section id="kinh-nghiem">
+            <h2 class="tieu-de">Học vấn, kinh nghiệm và hoạt động</h2>
+            <div class="timeline">
+                <div class="card">
+                    <div class="content">
+                        <p class="thoi-gian">05/11/2026</p>
+                        <h3>Đạt học lực loại Giỏi năm học 2025–2026</h3>
+                        <p class="don-vi">Trường Đại học Sư phạm Kỹ thuật – Đại học Đà Nẵng</p>
+                        <p class="mo-ta">
+                            Hoàn thành năm học đầu tiên với kết quả học tập loại Giỏi. Nắm vững các học phần nền tảng về tư duy lập trình và đại cương, tạo đà để tiếp cận tốt các môn chuyên ngành ở năm hai như Lập trình hướng đối tượng, Cơ sở dữ liệu 2 và Thiết kế Web.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <div class="content">
+                        <p class="thoi-gian">28/08/2025</p>
+                        <h3>Trúng tuyển ngành Công nghệ thông tin</h3>
+                        <p class="don-vi">
+                            Khoa Công nghệ số – Trường Đại học Sư phạm Kỹ thuật – Đại học Đà Nẵng
+                        </p>
+                        <p class="mo-ta">
+                            Chính thức trở thành sinh viên Bộ môn Công nghệ thông tin, Khoa Công nghệ số. Bắt đầu hành trình rèn luyện chuyên môn về lập trình, cơ sở dữ liệu, hệ thống mạng và từng bước xây dựng các dự án web thực tế.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <div class="content">
+                        <p class="thoi-gian">16/07/2025</p>
+                        <h3>Tốt nghiệp Trung học phổ thông</h3>
+                        <p class="don-vi">
+                            Trường THPT Số 1 Tư Nghĩa
+                        </p>
+                        <p class="mo-ta">
+                            Hoàn thành chương trình giáo dục phổ thông, củng cố nền tảng Toán học, tư duy logic và thói quen tự học — bước đệm quan trọng để theo đuổi lĩnh vực Công nghệ thông tin ở bậc đại học.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- 7. Liên hệ -->
+        <section id="lien-he">
+            <div class="thong-tin">
+                <p>Trần Như Hiếu</p>
+                <p>Email: tnh221207@gmail.com</p>
+                <p>SDT: 0944817925</p>
+            </div>
+        
+            <div class="ho-so">
+                <a href="https://www.hackerrank.com/profile/tnh221207" target="_blank">
+                    <img class="icon" src="icons/hackerrank.png" alt="trang-ca-nhan-hackerank"/>
+                    Hackerrank
+                </a>
+        
+                <a href="https://www.linkedin.com/in/trannhuhieu/" target="_blank">
+                    <img class="icon" src="icons/LinkedIn.svg" alt="trang-ca-nhan-LinkedIn"/>
+                    LinkedIn
+                </a>
+        
+                <a href="https://github.com/HiuChann207" target="_blank">
+                    <img class="icon" src="icons/github.svg" alt="trang-ca-nhan-github"/>
+                    Github
+                </a>
+            </div>
+        
+            <div class="bieu-mau">
+                <form action="" method="post">
+                    <div>
+                        <label>Họ và tên</label>
+                        <input type="text" placeholder="Nguyễn Văn A" required />
+                    </div>
+                    <div>
+                        <label>Email</label>
+                        <input type="email" placeholder="nguyenvana@gmail.com" required>
+                    </div>
+                    <div>
+                        <label>Chủ đề</label>
+                        <input type="text" placeholder="Chủ đề" />
+                    </div>
+                    <div>
+                        <label>Nội dung</label>
+                        <textarea rows="3" placeholder="Nội dung"></textarea>
+                    </div>
+                    <input type="submit" value="Gửi">
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- 8. Footer -->
+    <footer>
+        <p>Trần Như Hiếu</p>
+        <p>2026</p>
+        <div class="mang-xa-hoi">
+            <a href="https://www.facebook.com/profile.php?id=61594160266162" target="_blank">
+                <img class="icon" src="icons/facebook.svg" alt="trang-ca-nhan-facebook"/>
+            </a>
+
+            <a href="https://github.com/HiuChann207" target="_blank">
+                <img class="icon" src="icons/github.svg" alt="trang-ca-nhan-github"/>
+            </a>
+        </div>
+        <button class="ve-dau-trang zoom">
+            <a href="#gt-dau-trang">
+                <img src="icons/returnToTop.svg">
+            </a>
+        </button>
+    </footer>
+    <script src="JS/script.js" defer></script>
+</body>
+</html>
